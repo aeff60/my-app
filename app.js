@@ -1,4 +1,3 @@
-function greet() {
-    console.log("Welcome to the my application!");
-}
+const greet = require('./greet');
 greet();
+
